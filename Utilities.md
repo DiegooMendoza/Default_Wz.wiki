@@ -1,11 +1,17 @@
-Welcome to the Default_Wz wiki!
-
+Welcome to the wiki!
 
 **Make Migrations**
-
+```sh
 ve/bin/python manage.py migrate
-
-
+```
+**Build Statics**
+```sh
+spotlight/static$ npm run watch:js
+```
+**edit Hosts**
+```sh
+sudo -i gedit /etc/hosts
+```
 
 # Fix local - master
 

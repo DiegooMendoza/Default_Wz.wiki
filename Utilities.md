@@ -8,6 +8,14 @@ ve/bin/python manage.py migrate
 ```sh
 spotlight/static$ npm run watch:js
 ```
+**Build Statics - Complete**
+```sh
+npm run wazoku-build 
+```
+**Build and Watch statics - For debug**
+```sh
+npm run watch:js 
+```sh
 **edit Hosts**
 ```sh
 sudo -i gedit /etc/hosts

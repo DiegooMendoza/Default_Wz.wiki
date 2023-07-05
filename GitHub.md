@@ -10,6 +10,7 @@ reabse
 git checkout master
 git pull
 git fetch
+git checkout my_branch
 git rebase master
 git push --force-with-lease origin task/IS-14981_Backend_for_recommended_challenges_and_ideas
 ```

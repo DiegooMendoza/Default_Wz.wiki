@@ -5,7 +5,7 @@ git reset HEAD@{7}
 git push --force-with-lease origin task/IS-14981_Backend_for_recommended_challenges_and_ideas
 ```
 
-reabse
+Rebase
 ```
 git checkout master
 git pull
